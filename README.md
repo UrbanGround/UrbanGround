@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/5d54be64-e033-4356-ba65-914cd8ade33c
+
 <p align="center">
   <img src="docs/assets/urbanground-header.png" width="940" alt="UrbanGround: From Local Perception to Spatial Agency in a Real-Scale City">
 </p>
